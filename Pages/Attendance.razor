@@ -1,0 +1,43 @@
+@page "/attendance"
+@using EventEaseApp.Models
+
+<h3>Attendance Tracker</h3>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Attendee</th>
+            <th>Status</th>
+            <th>Mark Present</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var attendee in attendees)
+        {
+            <tr>
+                <td>@attendee.Name</td>
+                <td>@(attendee.Present ? "Present" : "Absent")</td>
+                <td><button class="btn btn-success btn-sm" @onclick="() => MarkPresent(attendee)">Mark Present</button></td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Attendee> attendees = new()
+    {
+        new Attendee { Name = "Alice" },
+        new Attendee { Name = "Bob" }
+    };
+
+    private void MarkPresent(Attendee attendee)
+    {
+        attendee.Present = true;
+    }
+
+    public class Attendee
+{
+    public string Name { get; set; } = string.Empty;
+    public bool Present { get; set; } = false;
+}
+}

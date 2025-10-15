@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\obj\\Debug\\net8.0\\compressed\\f3017okx3c.gz",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\obj\\Debug\\net8.0\\scopedcss\\bundle\\EventEaseApp.styles.css",
+      "PackagePath": "staticwebassets\\EventEaseApp.styles.css"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\icon-192.png",
+      "PackagePath": "staticwebassets\\icon-192.png"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\html\\blazor\\EventEaseApp\\wwwroot\\sample-data\\weather.json",
+      "PackagePath": "staticwebassets\\sample-data\\weather.json"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EventEaseApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EventEaseApp.props",
+      "PackagePath": "build\\EventEaseApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EventEaseApp.props",
+      "PackagePath": "buildMultiTargeting\\EventEaseApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EventEaseApp.props",
+      "PackagePath": "buildTransitive\\EventEaseApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

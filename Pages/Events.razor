@@ -1,0 +1,15 @@
+@page "/events"
+@using EventEaseApp.Models
+@using EventEaseApp.Components
+
+<h3>Events</h3>
+<EventCard Event="@myEvent" />
+
+@code {
+    private EventModel myEvent = new EventModel
+    {
+        Name = "Tech Conference",
+        Date = DateTime.Now,
+        Location = "New York"
+    };
+}
